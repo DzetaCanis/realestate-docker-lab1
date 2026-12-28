@@ -1,0 +1,6 @@
+# Локальна розробка: відкриває порт PostgreSQL для хоста.
+# Використання: docker compose -f docker-compose.yaml -f docker-compose.local.yaml up -d db
+services:
+  db:
+    ports:
+      - "5433:5432"
